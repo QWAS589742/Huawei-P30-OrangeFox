@@ -5,12 +5,11 @@ OrangeFox Recovery for Huawei P30 (ELE-AL00)
 - 版本：Unofficial
 
 ## 刷入
-1. 确认已解锁 Bootloader，并备份原厂 `recovery_ramdisk`、`kernel`、`misc` 等分区。
+1. 确认已解锁 Bootloader，并备份原厂 `recovery_ramdisk`` 等分区。
 2. Fastboot / 工厂 FB 刷入：
 
 ```bash
 fastboot flash recovery_ramdisk XXX.img
-fastboot flash erecovery_ramdisk XXX.img
 ```
 
 3. 刷完手动进 Recovery：关机后按住 **音量上 + 电源**，避免系统覆盖。
